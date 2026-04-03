@@ -12,9 +12,9 @@ serves the Flask app including the REST API and the single-page UI.
 ## Modules
 | Module | Description |
 |---|---|
-| `jlynn_website.web` | Flask app with `GET /` (UI) and REST API routes |
-| `jlynn_website.scheduling` | Client appointment scheduling logic |
-| `jlynn_website.content` | Classes, resources, and presentations data layer |
+| `jlynn_website.web` | Flask app factory (`create_app`) and `main` entry point; serves `GET /` (SPA) |
+
+> Note: `jlynn_website.scheduling` and `jlynn_website.content` are planned but not yet implemented.
 
 ## Running the Web Server
 ```bash
